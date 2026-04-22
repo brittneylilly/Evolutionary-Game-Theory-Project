@@ -1,0 +1,540 @@
+nitrogen,plant,Population,Rhizobia,rhizobia.type,rack,nodules,alive,nodweight,IndNodWeight,EstNodWeight,PlantWeight,RootWeight,TotalWeight
+high,1,Lux,Lux,mix,56,90,1,0.009,0.0009,0.081,0.65,0.15,0.8
+high,1,Original,Lux,mix,16,24,1,0.0054,0.00054,0.01296,0.34,0.1,0.44
+high,1,Marshall,Lux,mix,57,44,1,0.0016,0.00016,0.00704,0.37,0.15,0.52
+high,2,Marshall,Lux,mix,55,6,1,0.0051,0.00085,0.0051,0.34,0.08,0.42
+high,2,Original,Lux,mix,46,37,1,0.0039,0.00039,0.01443,0.52,0.14,0.66
+high,2,Lux,Lux,mix,20,8,1,0.0048,0.0006,0.0048,0.47,0.19,0.66
+high,3,Marshall,Lux,mix,54,47,1,0.0038,0.00038,0.01786,0.6,0.2,0.8
+low,3,Lux,Lux,mix,81,48,1,0.0012,0.00012,0.00576,0.65,0.26,0.91
+high,3,Original,Lux,mix,50,74,1,0.0056,0.00056,0.04144,0.56,0.28,0.84
+high,4,Lux,Lux,mix,89,29,1,0.0053,0.00053,0.01537,0.3,0.07,0.37
+high,4,Marshall,Lux,mix,49,14,1,0.0026,0.00026,0.00364,0.29,0.08,0.37
+high,4,Original,Lux,mix,51,85,1,0.0021,0.00021,0.01785,0.66,0.24,0.9
+high,5,Original,Lux,mix,18,17,1,0.0047,0.00047,0.00799,0.36,0.17,0.53
+high,5,Lux,Lux,mix,18,17,1,0.007,0.0007,0.0119,0.4,0.2,0.6
+high,5,Marshall,Lux,mix,27,,0,,,,,,0
+high,6,Lux,Lux,mix,83,23,1,0.0115,0.00115,0.02645,0.63,0.15,0.78
+high,6,Original,Lux,mix,74,12,1,0.0024,0.00024,0.00288,0.37,0.1,0.47
+high,6,Marshall,Lux,mix,23,32,1,0.0055,0.00055,0.0176,0.7,0.3,1
+high,7,Lux,Lux,mix,85,22,1,0.0058,0.00058,0.01276,0.49,0.11,0.6
+high,7,Original,Lux,mix,9,15,1,0.0037,0.00037,0.00555,0.27,0.08,0.35
+high,7,Marshall,Lux,mix,21,34,1,0.0043,0.00043,0.01462,0.49,0.24,0.73
+high,8,Lux,Lux,mix,79,47,1,0.0024,0.00024,0.01128,0.89,0.35,1.24
+high,8,Marshall,Lux,mix,60,32,1,0.0034,0.00034,0.01088,0.47,0.2,0.67
+high,8,Original,Lux,mix,20,35,1,0.0091,0.00091,0.03185,0.45,0.27,0.72
+high,9,Original,Lux,mix,27,19,1,0.0095,0.00095,0.01805,0.51,0.15,0.66
+high,9,Lux,Lux,mix,14,20,1,0.0078,0.00078,0.0156,0.42,0.16,0.58
+high,9,Marshall,Lux,mix,68,110,1,0.0055,0.00055,0.0605,1.01,0.54,1.55
+high,10,Original,Lux,mix,13,10,1,0.0029,0.00029,0.0029,0.45,0.15,0.6
+high,10,Lux,Lux,mix,4,11,1,0.0062,0.00062,0.00682,0.3,0.12,0.42
+high,10,Marshall,Lux,mix,,,0,,,,,,0
+high,11,Lux,Lux,mix,86,50,1,0.0135,0.00135,0.0675,0.5,0.14,0.64
+high,11,Original,Lux,mix,60,73,1,0.0077,0.00077,0.05621,0.67,0.29,0.96
+high,11,Marshall,Lux,mix,28,31,1,0.0098,0.00098,0.03038,0.44,0.21,0.65
+high,12,Marshall,Lux,mix,26,11,1,0.0035,0.00035,0.00385,0.14,0.03,0.17
+high,12,Lux,Lux,mix,77,7,1,0.0044,0.00044,0.00308,0.21,0.06,0.27
+high,12,Original,Lux,mix,14,51,1,0.0067,0.00067,0.03417,0.57,0.28,0.85
+high,13,Lux,Lux,mix,12,27,1,0.0057,0.00057,0.01539,0.27,0.1,0.37
+high,13,Marshall,Lux,mix,37,63,1,0.0049,0.00049,0.03087,0.64,0.37,1.01
+high,13,Original,Lux,mix,35,22,1,0.0085,0.00085,0.0187,0.88,0.53,1.41
+high,14,Original,Lux,mix,32,23,1,0.0061,0.00061,0.01403,0.51,0.09,0.6
+high,14,Lux,Lux,mix,87,40,1,0.0043,0.00043,0.0172,0.51,0.14,0.65
+high,14,Marshall,Lux,mix,30,41,1,0.0061,0.00061,0.02501,0.46,0.19,0.65
+high,15,Lux,Lux,mix,84,46,1,0.0023,0.00023,0.01058,0.83,0.23,1.06
+high,15,Original,Lux,mix,66,85,1,0.0036,0.00036,0.0306,0.56,0.2,0.76
+high,15,Marshall,Lux,mix,29,25,1,0.0066,0.00066,0.0165,0.41,0.15,0.56
+high,16,Marshall,Lux,mix,64,65,1,0.0023,0.00023,0.01495,0.4,0.09,0.49
+high,16,Lux,Lux,mix,76,18,1,0.0042,0.00042,0.00756,0.48,0.15,0.63
+high,16,Original,Lux,mix,64,60,1,0.0076,0.00076,0.0456,0.5,0.18,0.68
+high,17,Original,Lux,mix,2,8,1,,,,0.25,0.07,0.32
+high,17,Marshall,Lux,mix,43,16,1,0.0116,0.00116,0.01856,0.41,0.14,0.55
+high,17,Lux,Lux,mix,5,35,1,0.0049,0.00049,0.01715,0.34,0.16,0.5
+high,18,Lux,Lux,mix,48,37,1,0.0038,0.00038,0.01406,0.42,0.11,0.53
+high,18,Original,Lux,mix,43,28,1,0.0135,0.00135,0.0378,0.61,0.19,0.8
+high,18,Marshall,Lux,mix,38,3,1,0.0015,0.0005,0.0015,0.4,0.14,0.54
+high,19,Marshall,Lux,mix,41,16,1,0.0041,0.00041,0.00656,0.33,0.08,0.41
+high,19,Lux,Lux,mix,24,12,1,0.0046,0.00046,0.00552,0.34,0.09,0.43
+high,19,Original,Lux,mix,37,34,1,0.006,0.0006,0.0204,0.72,0.36,1.08
+high,20,Marshall,Lux,mix,3,18,1,0.0028,0.00028,0.00504,0.22,0.06,0.28
+high,20,Original,Lux,mix,42,21,1,0.0044,0.00044,0.00924,0.18,0.07,0.25
+high,20,Lux,Lux,mix,,,0,,,,,,0
+high,21,Lux,Lux,mix,9,13,1,0.0033,0.00033,0.00429,0.23,0.06,0.29
+high,21,Original,Lux,mix,81,132,1,0.0046,0.00046,0.06072,0.91,0.34,1.25
+high,21,Marshall,Lux,mix,59,28,1,0.0064,0.00064,0.01792,0.41,0.2,0.61
+high,22,Original,Lux,mix,88,55,1,0.0067,0.00067,0.03685,0.68,0.16,0.84
+high,22,Lux,Lux,mix,52,22,1,0.0022,0.00022,0.00484,0.5,0.12,0.62
+high,22,Marshall,Lux,mix,52,28,1,0.0049,0.00049,0.01372,0.31,0.09,0.4
+high,23,Original,Lux,mix,89,48,1,0.0058,0.00058,0.02784,0.73,0.17,0.9
+high,23,Marshall,Lux,mix,51,18,1,0.004,0.0004,0.0072,0.32,0.09,0.41
+high,23,Lux,Lux,mix,59,31,1,0.0044,0.00044,0.01364,0.63,0.25,0.88
+high,24,Marshall,Lux,mix,90,31,1,0.009,0.0009,0.0279,0.55,0.08,0.63
+high,24,Original,Lux,mix,78,12,1,0.0017,0.00017,0.00204,0.26,0.05,0.31
+low,24,Lux,Lux,mix,59,42,1,0.0053,0.00053,0.02226,1.17,0.33,1.5
+high,25,Lux,Lux,mix,10,37,1,0.0026,0.00026,0.00962,0.25,0.07,0.32
+high,25,Original,Lux,mix,83,32,1,0.0061,0.00061,0.01952,0.35,0.11,0.46
+high,25,Marshall,Lux,mix,18,36,1,0.0075,0.00075,0.027,0.34,0.15,0.49
+high,26,Lux,Lux,mix,11,10,1,0.0043,0.00043,0.0043,0.27,0.06,0.33
+high,26,Original,Lux,mix,84,19,1,0.0029,0.00029,0.00551,0.18,0.04,0.22
+high,26,Marshall,Lux,mix,16,42,1,0.0085,0.00085,0.0357,0.59,0.21,0.8
+high,27,Lux,Lux,mix,74,15,1,0.0024,0.00024,0.0036,0.53,0.13,0.66
+high,27,Original,Lux,mix,80,24,1,0.0014,0.00014,0.00336,0.42,0.12,0.54
+high,27,Marshall,Lux,mix,9,45,1,0.0057,0.00057,0.02565,0.46,0.21,0.67
+high,28,Original,Lux,mix,87,7,1,0.0023,0.00023,0.00161,0.3,0.08,0.38
+high,28,Lux,Lux,mix,71,22,1,0.0076,0.00076,0.01672,0.51,0.2,0.71
+high,28,Marshall,Lux,mix,53,74,1,0.0065,0.00065,0.0481,0.44,0.19,0.63
+high,29,Marshall,Lux,mix,72,43,1,0.0043,0.00043,0.01849,0.36,0.08,0.44
+high,29,Original,Lux,mix,11,22,1,0.0039,0.00039,0.00858,0.32,0.09,0.41
+high,29,Lux,Lux,mix,63,21,1,0.0059,0.00059,0.01239,0.44,0.14,0.58
+high,30,Marshall,Lux,mix,14,29,1,0.004,0.0004,0.0116,0.26,0.08,0.34
+high,30,Lux,Lux,mix,22,17,1,0.0115,0.00115,0.01955,0.52,0.19,0.71
+high,30,Original,Lux,mix,63,35,1,0.0044,0.00044,0.0154,0.5,0.21,0.71
+low,31,Lux,Lux,mix,50,21,1,0.0037,0.00037,0.00777,0.26,0.07,0.33
+low,31,Marshall,Lux,mix,17,18,1,0.0106,0.00106,0.01908,0.28,0.08,0.36
+low,31,Original,Lux,mix,24,78,1,0.0063,0.00063,0.04914,0.59,0.28,0.87
+low,32,Original,Lux,mix,4,58,1,0.0067,0.00067,0.03886,0.34,0.12,0.46
+low,32,Lux,Lux,mix,65,38,1,0.008,0.0008,0.0304,0.61,0.23,0.84
+low,32,Marshall,Lux,mix,15,55,1,0.0078,0.00078,0.0429,0.44,0.33,0.77
+low,33,Original,Lux,mix,53,63,1,0.0044,0.00044,0.02772,0.44,0.16,0.6
+low,33,Lux,Lux,mix,6,15,1,0.0034,0.00034,0.0051,0.38,0.22,0.6
+low,33,Marshall,Lux,mix,33,50,1,0.0066,0.00066,0.033,0.41,0.26,0.67
+low,34,Marshall,Lux,mix,75,19,1,0.004,0.0004,0.0076,0.36,0.11,0.47
+low,34,Original,Lux,mix,10,27,1,0.0025,0.00025,0.00675,0.3,0.12,0.42
+low,34,Lux,Lux,mix,7,16,1,0.0046,0.00046,0.00736,0.34,0.19,0.53
+low,35,Marshall,Lux,mix,61,49,1,0.0063,0.00063,0.03087,0.53,0.15,0.68
+low,35,Original,Lux,mix,67,13,1,0.0046,0.00046,0.00598,0.19,0.06,0.25
+low,35,Lux,Lux,mix,8,12,1,0.0069,0.00069,0.00828,0.27,0.12,0.39
+low,36,Marshall,Lux,mix,20,23,1,0.0053,0.00053,0.01219,0.38,0.09,0.47
+low,36,Original,Lux,mix,25,50,1,0.0065,0.00065,0.0325,0.35,0.13,0.48
+low,36,Lux,Lux,mix,16,12,1,0.0093,0.00093,0.01116,0.29,0.12,0.41
+low,37,Original,Lux,mix,47,20,1,0.0031,0.00031,0.0062,0.14,0.04,0.18
+low,37,Lux,Lux,mix,73,22,1,0.0052,0.00052,0.01144,0.3,0.12,0.42
+low,37,Marshall,Lux,mix,2,42,1,0.0089,0.00089,0.03738,0.22,0.13,0.35
+low,38,Original,Lux,mix,31,127,1,0.0042,0.00042,0.05334,0.61,0.26,0.87
+low,38,Marshall,Lux,mix,39,38,1,0.007,0.0007,0.0266,0.56,0.25,0.81
+low,38,Lux,Lux,mix,67,88,1,0.0043,0.00043,0.03784,0.56,0.34,0.9
+low,39,Lux,Lux,mix,90,23,1,0.0073,0.00073,0.01679,0.31,0.03,0.34
+low,39,Original,Lux,mix,72,33,1,0.0021,0.00021,0.00693,0.25,0.13,0.38
+low,39,Marshall,Lux,mix,47,54,1,0.0026,0.00026,0.01404,0.23,0.12,0.35
+low,40,Marshall,Lux,mix,46,12,1,0.0028,0.00028,0.00336,0.4,0.08,0.48
+low,40,Original,Lux,mix,90,12,1,0.0089,0.00089,0.01068,0.19,0.04,0.23
+low,40,Lux,Lux,mix,15,25,1,0.0066,0.00066,0.0165,0.2,0.16,0.36
+low,41,Marshall,Lux,mix,87,47,1,0.0041,0.00041,0.01927,0.52,0.1,0.62
+low,41,Original,Lux,mix,69,38,1,0.0034,0.00034,0.01292,0.38,0.11,0.49
+low,41,Lux,Lux,mix,2,49,1,0.0058,0.00058,0.02842,0.31,0.13,0.44
+low,42,Marshall,Lux,mix,83,35,1,0.0005,0.00005,0.00175,0.57,0.15,0.72
+low,42,Original,Lux,mix,75,34,1,0.0065,0.00065,0.0221,0.46,0.13,0.59
+low,42,Lux,Lux,mix,26,45,1,0.0097,0.00097,0.04365,0.54,0.42,0.96
+low,43,Original,Lux,mix,56,99,1,0.0088,0.00088,0.08712,0.66,0.2,0.86
+low,43,Marshall,Lux,mix,85,75,1,0.0053,0.00053,0.03975,0.5,0.16,0.66
+low,43,Lux,Lux,mix,27,49,1,0.0137,0.00137,0.06713,0.62,0.3,0.92
+low,44,Lux,Lux,mix,28,33,1,0.0027,0.00027,0.00891,0.38,0.11,0.49
+low,44,Original,Lux,mix,71,29,1,0.0098,0.00098,0.02842,0.22,0.08,0.3
+low,44,Marshall,Lux,mix,80,53,1,0.0055,0.00055,0.02915,0.37,0.15,0.52
+low,45,Marshall,Lux,mix,78,51,1,0.0092,0.00092,0.04692,0.48,0.14,0.62
+low,45,Lux,Lux,mix,29,32,1,0.0038,0.00038,0.01216,0.4,0.12,0.52
+low,45,Original,Lux,mix,57,29,1,0.0126,0.00126,0.03654,0.48,0.22,0.7
+low,46,Original,Lux,mix,55,20,1,0.0027,0.00027,0.0054,0.32,0.11,0.43
+low,46,Marshall,Lux,mix,86,85,1,0.0075,0.00075,0.06375,0.42,0.2,0.62
+low,46,Lux,Lux,mix,31,41,1,0.01,0.001,0.041,0.46,0.23,0.69
+low,47,Marshall,Lux,mix,88,30,1,0.0056,0.00056,0.0168,0.29,0.05,0.34
+low,47,Original,Lux,mix,54,28,1,0.0065,0.00065,0.0182,0.44,0.2,0.64
+low,47,Lux,Lux,mix,34,55,1,0.006,0.0006,0.033,0.73,0.39,1.12
+low,48,Marshall,Lux,mix,79,28,1,0.0052,0.00052,0.01456,0.41,0.18,0.59
+low,48,Original,Lux,mix,49,35,1,0.0046,0.00046,0.0161,0.33,0.16,0.49
+low,48,Lux,Lux,mix,35,68,1,0.0041,0.00041,0.02788,0.52,0.28,0.8
+low,49,Marshall,Lux,mix,12,41,1,0.0077,0.00077,0.03157,0.53,0.24,0.77
+low,49,Original,Lux,mix,23,69,1,0.0062,0.00062,0.04278,0.58,0.34,0.92
+low,49,Lux,Lux,mix,36,34,1,0.0098,0.00098,0.03332,0.34,0.2,0.54
+low,50,Lux,Lux,mix,41,12,1,0.0024,0.00024,0.00288,0.3,0.06,0.36
+low,50,Original,Lux,mix,1,12,1,0.0052,0.00052,0.00624,0.23,0.07,0.3
+low,50,Marshall,Lux,mix,24,18,1,0.0098,0.00098,0.01764,0.44,0.24,0.68
+low,51,Lux,Lux,mix,43,67,1,0.0053,0.00053,0.03551,0.44,0.16,0.6
+low,51,Marshall,Lux,mix,76,22,1,0.0054,0.00054,0.01188,0.37,0.15,0.52
+low,51,Original,Lux,mix,26,34,1,0.0078,0.00078,0.02652,0.28,0.2,0.48
+low,52,Marshall,Lux,mix,77,68,1,0.0022,0.00022,0.01496,0.5,0.2,0.7
+low,52,Lux,Lux,mix,44,39,1,0.0044,0.00044,0.01716,0.38,0.17,0.55
+low,52,Original,Lux,mix,28,,0,,,,,,0
+low,53,Marshall,Lux,mix,73,21,1,0.0065,0.00065,0.01365,0.45,0.15,0.6
+low,53,Original,Lux,mix,33,46,1,0.0049,0.00049,0.02254,0.56,0.27,0.83
+low,53,Lux,Lux,mix,45,18,1,0.006,0.0006,0.0108,0.41,0.23,0.64
+low,54,Marshall,Lux,mix,11,39,1,0.0014,0.00014,0.00546,0.45,0.17,0.62
+low,54,Lux,Lux,mix,55,46,1,0.0041,0.00041,0.01886,0.54,0.25,0.79
+low,54,Original,Lux,mix,30,19,1,0.0027,0.00027,0.00513,0.14,0.07,0.21
+low,55,Lux,Lux,mix,58,33,1,0.0061,0.00061,0.02013,0.28,0.1,0.38
+low,55,Marshall,Lux,mix,5,11,1,0.0101,0.00101,0.01111,0.37,0.19,0.56
+low,55,Original,Lux,mix,68,114,1,0.0051,0.00051,0.05814,0.87,0.62,1.49
+low,56,Lux,Lux,mix,57,10,1,0.0069,0.00069,0.0069,0.59,0.15,0.74
+low,56,Marshall,Lux,mix,48,49,1,0.0034,0.00034,0.01666,0.44,0.14,0.58
+low,56,Original,Lux,mix,70,,0,,,,,,0
+low,57,Lux,Lux,mix,60,72,1,0.0027,0.00027,0.01944,0.6,0.22,0.82
+low,57,Original,Lux,mix,39,51,1,0.0061,0.00061,0.03111,0.56,0.27,0.83
+low,57,Marshall,Lux,mix,44,25,1,0.0036,0.00036,0.009,0.43,0.21,0.64
+low,58,Lux,Lux,mix,62,47,1,0.0028,0.00028,0.01316,0.47,0.21,0.68
+low,58,Marshall,Lux,mix,22,57,1,0.0048,0.00048,0.02736,0.55,0.26,0.81
+low,58,Original,Lux,mix,34,81,1,0.0067,0.00067,0.05427,0.57,0.33,0.9
+low,59,Original,Lux,mix,3,51,1,0.0054,0.00054,0.02754,0.33,0.16,0.49
+low,59,Lux,Lux,mix,66,121,1,0.002,0.0002,0.0242,0.52,0.26,0.78
+low,59,Marshall,Lux,mix,25,19,1,0.0081,0.00081,0.01539,0.38,0.19,0.57
+low,60,Original,Lux,mix,38,66,1,0.0045,0.00045,0.0297,0.34,0.11,0.45
+low,60,Lux,Lux,mix,68,19,1,0.0159,0.00159,0.03021,0.58,0.29,0.87
+low,60,Marshall,Lux,mix,6,52,1,0.0061,0.00061,0.03172,0.5,0.38,0.88
+high,1,Original,Marshall,mix,84,26,1,0.0003,0.00003,0.00078,0.79,0.23,1.02
+high,1,Marshall,Marshall,mix,60,13,1,0.0058,0.00058,0.00754,0.73,0.3,1.03
+high,1,Lux,Marshall,mix,14,19,1,0.0028,0.00028,0.00532,0.38,0.18,0.56
+high,2,Original,Marshall,mix,85,18,1,0.0039,0.00039,0.00702,0.4,0.1,0.5
+high,2,Marshall,Marshall,mix,58,28,1,0.0013,0.00013,0.00364,0.79,0.22,1.01
+high,2,Lux,Marshall,mix,7,13,1,,,,0.26,0.21,0.47
+high,3,Lux,Marshall,mix,8,21,1,0.0022,0.00022,0.00462,0.15,0.03,0.18
+high,3,Marshall,Marshall,mix,57,24,1,0.0037,0.00037,0.00888,1.31,0.44,1.75
+high,3,Original,Marshall,mix,82,27,1,0.0004,0.00004,0.00108,0.45,0.21,0.66
+high,4,Marshall,Marshall,mix,49,12,1,0.0042,0.00042,0.00504,0.21,0.03,0.24
+high,4,Lux,Marshall,mix,50,29,1,0.0022,0.00022,0.00638,0.43,0.1,0.53
+high,4,Original,Marshall,mix,86,11,1,0.0033,0.00033,0.00363,0.49,0.13,0.62
+high,5,Lux,Marshall,mix,18,22,1,0.0045,0.00045,0.0099,0.33,0.09,0.42
+high,5,Original,Marshall,mix,87,18,1,0.0044,0.00044,0.00792,0.45,0.13,0.58
+high,5,Marshall,Marshall,mix,27,28,1,0.0051,0.00051,0.01428,0.4,0.18,0.58
+high,6,Lux,Marshall,mix,74,16,1,0.0016,0.00016,0.00256,0.36,0.05,0.41
+high,6,Original,Marshall,mix,81,26,1,0.0002,0.00002,0.00052,0.7,0.2,0.9
+high,6,Marshall,Marshall,mix,13,25,1,0.0055,0.00055,0.01375,0.51,0.25,0.76
+high,7,Lux,Marshall,mix,15,14,1,0.0015,0.00015,0.0021,0.37,0.09,0.46
+high,7,Original,Marshall,mix,89,10,1,0.0045,0.00045,0.0045,0.3,0.08,0.38
+high,7,Marshall,Marshall,mix,23,31,1,0.0031,0.00031,0.00961,0.52,0.21,0.73
+high,8,Original,Marshall,mix,79,39,1,0.001,0.0001,0.0039,0.4,0.11,0.51
+high,8,Lux,Marshall,mix,17,13,1,0.001,0.0001,0.0013,0.33,0.11,0.44
+high,8,Marshall,Marshall,mix,,,0,,,,,,0
+high,9,Lux,Marshall,mix,54,21,1,0.0055,0.00055,0.01155,0.4,0.08,0.48
+high,9,Original,Marshall,mix,47,23,1,0.0047,0.00047,0.01081,0.35,0.12,0.47
+high,9,Marshall,Marshall,mix,30,12,1,0.0052,0.00052,0.00624,0.73,0.31,1.04
+high,10,Lux,Marshall,mix,19,10,1,0.0024,0.00024,0.0024,0.21,0.05,0.26
+high,10,Original,Marshall,mix,78,19,1,0.0014,0.00014,0.00266,0.42,0.11,0.53
+high,10,Marshall,Marshall,mix,64,59,1,0.0029,0.00029,0.01711,0.79,0.26,1.05
+high,11,Lux,Marshall,mix,72,41,1,0.0023,0.00023,0.00943,0.39,0.11,0.5
+high,11,Marshall,Marshall,mix,62,18,1,0.0056,0.00056,0.01008,0.28,0.09,0.37
+high,11,Original,Marshall,mix,77,20,1,0.0003,0.00003,0.0006,0.58,0.22,0.8
+high,12,Lux,Marshall,mix,69,22,1,0.0015,0.00015,0.0033,0.32,0.05,0.37
+high,12,Marshall,Marshall,mix,70,28,1,0.0005,0.00005,0.0014,0.25,0.08,0.33
+high,12,Original,Marshall,mix,4,10,1,0.0053,0.00053,0.0053,0.23,0.08,0.31
+high,13,Lux,Marshall,mix,34,40,1,0.0029,0.00029,0.0116,0.45,0.17,0.62
+high,13,Marshall,Marshall,mix,45,12,1,0.0066,0.00066,0.00792,0.47,0.2,0.67
+high,13,Original,Marshall,mix,6,10,1,0.0048,0.00048,0.0048,0.37,0.23,0.6
+high,14,Lux,Marshall,mix,35,19,1,0.0014,0.00014,0.00266,0.53,0.26,0.79
+high,14,Marshall,Marshall,mix,37,17,1,0.0045,0.00045,0.00765,0.7,0.39,1.09
+high,14,Original,Marshall,mix,12,15,1,0.0029,0.00029,0.00435,0.38,0.24,0.62
+high,15,Marshall,Marshall,mix,35,21,1,0.0028,0.00028,0.00588,0.38,0.11,0.49
+high,15,Lux,Marshall,mix,3,18,1,0.0044,0.00044,0.00792,0.31,0.11,0.42
+high,15,Original,Marshall,mix,24,19,1,0.0042,0.00042,0.00798,0.83,0.35,1.18
+high,16,Original,Marshall,mix,76,11,1,0.0012,0.00012,0.00132,0.34,0.09,0.43
+high,16,Marshall,Marshall,mix,32,30,1,0.0028,0.00028,0.0084,0.48,0.19,0.67
+high,16,Lux,Marshall,mix,28,18,1,0.0038,0.00038,0.00684,0.53,0.21,0.74
+high,17,Lux,Marshall,mix,45,23,1,0.0034,0.00034,0.00782,0.39,0.13,0.52
+high,17,Marshall,Marshall,mix,39,20,1,0.0012,0.00012,0.0024,0.41,0.15,0.56
+high,17,Original,Marshall,mix,61,46,1,0.003,0.0003,0.0138,0.48,0.18,0.66
+high,18,Marshall,Marshall,mix,2,54,1,0.0024,0.00024,0.01296,0.43,0.11,0.54
+high,18,Original,Marshall,mix,20,15,1,0.0023,0.00023,0.00345,0.42,0.13,0.55
+high,18,Lux,Marshall,mix,40,10,1,0.0032,0.00032,0.0032,0.33,0.14,0.47
+high,19,Marshall,Marshall,mix,46,22,1,0.0028,0.00028,0.00616,0.7,0.17,0.87
+high,19,Original,Marshall,mix,5,23,1,0.0014,0.00014,0.00322,0.4,0.15,0.55
+high,19,Lux,Marshall,mix,41,11,1,0.0052,0.00052,0.00572,0.39,0.15,0.54
+high,20,Lux,Marshall,mix,39,16,1,0.0008,0.00008,0.00128,0.42,0.15,0.57
+high,20,Marshall,Marshall,mix,41,28,1,0.006,0.0006,0.0168,0.48,0.2,0.68
+high,20,Original,Marshall,mix,29,10,1,0.0036,0.00036,0.0036,0.43,0.22,0.65
+high,21,Original,Marshall,mix,67,74,1,0.005,0.0005,0.037,0.71,0.29,1
+high,21,Lux,Marshall,mix,77,37,1,0.0027,0.00027,0.00999,0.67,0.29,0.96
+high,21,Marshall,Marshall,mix,9,16,1,0.0052,0.00052,0.00832,0.44,0.27,0.71
+high,22,Original,Marshall,mix,48,29,1,0.0026,0.00026,0.00754,0.6,0.16,0.76
+high,22,Lux,Marshall,mix,89,11,1,0.0016,0.00016,0.00176,0.34,0.11,0.45
+high,22,Marshall,Marshall,mix,50,39,1,0.0006,0.00006,0.00234,0.56,0.26,0.82
+high,23,Marshall,Marshall,mix,51,22,1,0.0017,0.00017,0.00374,0.2,0.03,0.23
+high,23,Lux,Marshall,mix,88,21,1,0.003,0.0003,0.0063,0.6,0.15,0.75
+high,23,Original,Marshall,mix,63,44,1,0.0019,0.00019,0.00836,0.61,0.21,0.82
+high,24,Marshall,Marshall,mix,90,24,1,0.0039,0.00039,0.00936,0.77,0.17,0.94
+high,24,Original,Marshall,mix,25,16,1,0.0058,0.00058,0.00928,0.42,0.12,0.54
+high,24,Lux,Marshall,mix,86,22,1,0.0052,0.00052,0.01144,0.5,0.2,0.7
+high,25,Lux,Marshall,mix,84,22,1,0.0017,0.00017,0.00374,0.43,0.1,0.53
+high,25,Original,Marshall,mix,8,33,1,0.001,0.0001,0.0033,0.27,0.07,0.34
+high,25,Marshall,Marshall,mix,74,35,1,0.0021,0.00021,0.00735,0.59,0.18,0.77
+high,26,Lux,Marshall,mix,83,28,1,0.0017,0.00017,0.00476,0.52,0.1,0.62
+high,26,Marshall,Marshall,mix,65,24,1,0.0042,0.00042,0.01008,0.38,0.09,0.47
+high,26,Original,Marshall,mix,53,35,1,0.0042,0.00042,0.0147,0.49,0.22,0.71
+high,27,Lux,Marshall,mix,82,23,1,0.0022,0.00022,0.00506,0.71,0.24,0.95
+high,27,Original,Marshall,mix,73,14,1,0.0061,0.00061,0.00854,0.68,0.23,0.91
+high,27,Marshall,Marshall,mix,7,12,1,0.0043,0.00043,0.00516,0.42,0.15,0.57
+high,28,Lux,Marshall,mix,80,7,1,0.0017,0.00017,0.00119,0.21,0.03,0.24
+high,28,Original,Marshall,mix,22,16,1,0.0016,0.00016,0.00256,0.37,0.12,0.49
+high,28,Marshall,Marshall,mix,8,12,1,0.0033,0.00033,0.00396,0.28,0.2,0.48
+high,29,Marshall,Marshall,mix,14,27,1,0.0021,0.00021,0.00567,0.44,0.14,0.58
+high,29,Lux,Marshall,mix,5,16,1,0.0021,0.00021,0.00336,0.51,0.18,0.69
+high,29,Original,Marshall,mix,65,64,1,0.0021,0.00021,0.01344,0.78,0.3,1.08
+high,30,Lux,Marshall,mix,12,4,1,0.001,0.00025,0.001,0.45,0.17,0.62
+high,30,Marshall,Marshall,mix,20,15,1,0.0038,0.00038,0.0057,0.41,0.2,0.61
+high,30,Original,Marshall,mix,7,11,1,0.0025,0.00025,0.00275,0.38,0.33,0.71
+low,31,Marshall,Marshall,mix,19,29,1,0.0041,0.00041,0.01189,0.42,0.12,0.54
+low,31,Lux,Marshall,mix,24,3,1,0.0008,0.000266667,0.0008,0.23,0.07,0.3
+low,31,Original,Marshall,mix,15,43,1,0.0053,0.00053,0.02279,0.48,0.36,0.84
+low,32,Original,Marshall,mix,52,12,1,0.0032,0.00032,0.00384,0.14,0.04,0.18
+low,32,Lux,Marshall,mix,76,29,1,0.0018,0.00018,0.00522,0.37,0.15,0.52
+low,32,Marshall,Marshall,mix,17,36,1,0.0061,0.00061,0.02196,0.57,0.45,1.02
+low,33,Original,Marshall,mix,62,0,1,0,0,0,0.73,0.3,1.03
+low,33,Marshall,Marshall,mix,66,56,1,0.0037,0.00037,0.02072,0.99,0.41,1.4
+low,33,Lux,Marshall,mix,73,,0,,,,,,0
+low,34,Original,Marshall,mix,33,15,1,0.0028,0.00028,0.0042,0.29,0.09,0.38
+low,34,Marshall,Marshall,mix,75,58,1,0.0026,0.00026,0.01508,0.99,0.43,1.42
+low,34,Lux,Marshall,mix,67,40,1,0.0026,0.00026,0.0104,0.66,0.32,0.98
+low,35,Marshall,Marshall,mix,56,16,1,0.0033,0.00033,0.00528,0.7,0.28,0.98
+low,35,Lux,Marshall,mix,25,22,1,0.0058,0.00058,0.01276,0.55,0.29,0.84
+low,35,Original,Marshall,mix,,,0,,,,,,0
+low,36,Marshall,Marshall,mix,71,42,1,0.0007,0.00007,0.00294,0.77,0.32,1.09
+low,36,Original,Marshall,mix,45,26,1,0.0044,0.00044,0.01144,0.47,0.21,0.68
+low,36,Lux,Marshall,mix,,,0,,,,,,0
+low,37,Marshall,Marshall,mix,34,22,1,0.0033,0.00033,0.00726,0.32,0.11,0.43
+low,37,Original,Marshall,mix,43,11,1,0.0018,0.00018,0.00198,0.41,0.15,0.56
+low,37,Lux,Marshall,mix,51,40,1,0.003,0.0003,0.012,0.42,0.16,0.58
+low,38,Lux,Marshall,mix,57,48,1,0.0018,0.00018,0.00864,0.67,0.24,0.91
+low,38,Marshall,Marshall,mix,40,15,1,0.0069,0.00069,0.01035,0.41,0.17,0.58
+low,38,Original,Marshall,mix,39,24,1,0.0018,0.00018,0.00432,0.35,0.15,0.5
+low,39,Marshall,Marshall,mix,47,22,1,0.0025,0.00025,0.0055,0.55,0.23,0.78
+low,39,Original,Marshall,mix,34,16,1,0.0007,0.00007,0.00112,0.37,0.18,0.55
+low,39,Lux,Marshall,mix,38,31,1,0.0049,0.00049,0.01519,0.45,0.26,0.71
+low,40,Marshall,Marshall,mix,31,41,1,0.0035,0.00035,0.01435,0.39,0.11,0.5
+low,40,Original,Marshall,mix,44,15,1,0.0036,0.00036,0.0054,0.42,0.13,0.55
+low,40,Lux,Marshall,mix,47,44,1,0.0035,0.00035,0.0154,0.56,0.22,0.78
+low,41,Lux,Marshall,mix,56,43,1,0.0012,0.00012,0.00516,0.29,0.07,0.36
+low,41,Original,Marshall,mix,64,23,1,0.0028,0.00028,0.00644,0.44,0.16,0.6
+low,41,Marshall,Marshall,mix,87,23,1,0.0033,0.00033,0.00759,0.84,0.35,1.19
+low,42,Lux,Marshall,mix,71,25,1,0.0004,0.00004,0.001,0.34,0.09,0.43
+low,42,Marshall,Marshall,mix,82,60,1,0.0019,0.00019,0.0114,0.9,0.36,1.26
+low,42,Original,Marshall,mix,18,57,1,0.0025,0.00025,0.01425,0.54,0.33,0.87
+low,43,Original,Marshall,mix,17,25,1,0.0039,0.00039,0.00975,0.28,0.07,0.35
+low,43,Marshall,Marshall,mix,84,17,1,0.0028,0.00028,0.00476,0.59,0.22,0.81
+low,43,Lux,Marshall,mix,59,16,1,0.0078,0.00078,0.01248,0.44,0.18,0.62
+low,44,Original,Marshall,mix,74,66,1,0.0035,0.00035,0.0231,0.98,0.35,1.33
+low,44,Lux,Marshall,mix,61,45,1,0.0057,0.00057,0.02565,0.79,0.33,1.12
+low,44,Marshall,Marshall,mix,85,64,1,0.0037,0.00037,0.02368,0.57,0.28,0.85
+low,45,Original,Marshall,mix,58,44,1,0.0025,0.00025,0.011,0.61,0.21,0.82
+low,45,Marshall,Marshall,mix,81,44,1,0.0018,0.00018,0.00792,0.56,0.24,0.8
+low,45,Lux,Marshall,mix,21,29,1,0.0034,0.00034,0.00986,0.37,0.21,0.58
+low,46,Lux,Marshall,mix,1,21,1,0.0025,0.00025,0.00525,0.39,0.12,0.51
+low,46,Marshall,Marshall,mix,89,22,1,0.001,0.0001,0.0022,0.42,0.14,0.56
+low,46,Original,Marshall,mix,49,60,1,0.002,0.0002,0.012,0.53,0.22,0.75
+low,47,Lux,Marshall,mix,49,32,1,0.0028,0.00028,0.00896,0.44,0.11,0.55
+low,47,Original,Marshall,mix,59,18,1,0.0041,0.00041,0.00738,0.43,0.13,0.56
+low,47,Marshall,Marshall,mix,79,32,1,0.0014,0.00014,0.00448,0.69,0.49,1.18
+low,48,Lux,Marshall,mix,75,20,1,0.0026,0.00026,0.0052,0.41,0.12,0.53
+low,48,Marshall,Marshall,mix,78,49,1,0.0017,0.00017,0.00833,0.69,0.21,0.9
+low,48,Original,Marshall,mix,19,40,1,0.0046,0.00046,0.0184,0.62,0.31,0.93
+low,49,Lux,Marshall,mix,27,10,1,0.0026,0.00026,0.0026,0.46,0.11,0.57
+low,49,Marshall,Marshall,mix,11,37,1,0.0008,0.00008,0.00296,0.36,0.12,0.48
+low,49,Original,Marshall,mix,1,0,0,0,0,0,,,0
+low,50,Marshall,Marshall,mix,63,16,1,0.0024,0.00024,0.00384,0.43,0.19,0.62
+low,50,Lux,Marshall,mix,53,27,1,0.0027,0.00027,0.00729,0.51,0.23,0.74
+low,50,Original,Marshall,mix,60,29,1,0.0048,0.00048,0.01392,0.54,0.27,0.81
+low,51,Original,Marshall,mix,55,14,1,0.0053,0.00053,0.00742,0.47,0.15,0.62
+low,51,Marshall,Marshall,mix,4,23,1,0.0061,0.00061,0.01403,0.25,0.09,0.34
+low,51,Lux,Marshall,mix,13,26,1,0.0027,0.00027,0.00702,0.37,0.15,0.52
+low,52,Original,Marshall,mix,71,23,1,0.0055,0.00055,0.01265,0.37,0.12,0.49
+low,52,Marshall,Marshall,mix,76,21,1,0.0021,0.00021,0.00441,0.67,0.24,0.91
+low,52,Lux,Marshall,mix,70,45,1,0.0034,0.00034,0.0153,0.78,0.29,1.07
+low,53,Original,Marshall,mix,30,30,1,0.0029,0.00029,0.0087,0.35,0.05,0.4
+low,53,Lux,Marshall,mix,68,26,1,0.0023,0.00023,0.00598,0.64,0.26,0.9
+low,53,Marshall,Marshall,mix,36,40,1,0.0033,0.00033,0.0132,0.5,0.23,0.73
+low,54,Marshall,Marshall,mix,52,12,1,0.0043,0.00043,0.00516,0.35,0.1,0.45
+low,54,Original,Marshall,mix,13,10,1,0.0008,0.00008,0.0008,0.33,0.1,0.43
+low,54,Lux,Marshall,mix,64,26,1,0.0046,0.00046,0.01196,0.42,0.21,0.63
+low,55,Original,Marshall,mix,21,30,1,0.0051,0.00051,0.0153,0.19,0.04,0.23
+low,55,Lux,Marshall,mix,30,43,1,0.0038,0.00038,0.01634,0.52,0.22,0.74
+low,55,Marshall,Marshall,mix,10,16,1,0.0059,0.00059,0.00944,0.37,0.17,0.54
+low,56,Original,Marshall,mix,66,40,1,0.0021,0.00021,0.0084,0.72,0.27,0.99
+low,56,Lux,Marshall,mix,32,13,1,0.0022,0.00022,0.00286,0.34,0.13,0.47
+low,56,Marshall,Marshall,mix,67,47,1,0.0043,0.00043,0.02021,0.6,0.27,0.87
+low,57,Marshall,Marshall,mix,42,12,1,0.0066,0.00066,0.00792,0.32,0.1,0.42
+low,57,Lux,Marshall,mix,42,17,1,0.0025,0.00025,0.00425,0.44,0.17,0.61
+low,57,Original,Marshall,mix,36,48,1,0.0032,0.00032,0.01536,0.66,0.33,0.99
+low,58,Lux,Marshall,mix,43,39,1,0.0028,0.00028,0.01092,0.47,0.12,0.59
+low,58,Marshall,Marshall,mix,68,29,1,0.0028,0.00028,0.00812,0.51,0.19,0.7
+low,58,Original,Marshall,mix,41,13,1,0.0008,0.00008,0.00104,0.44,0.19,0.63
+low,59,Original,Marshall,mix,40,21,1,0.001,0.0001,0.0021,0.32,0.12,0.44
+low,59,Lux,Marshall,mix,37,16,1,0.0023,0.00023,0.00368,0.41,0.17,0.58
+low,59,Marshall,Marshall,mix,69,29,1,0.0043,0.00043,0.01247,0.51,0.23,0.74
+low,60,Lux,Marshall,mix,33,22,1,0.0032,0.00032,0.00704,0.47,0.15,0.62
+low,60,Marshall,Marshall,mix,53,41,1,0.0017,0.00017,0.00697,0.41,0.15,0.56
+low,60,Original,Marshall,mix,2,22,1,0.002,0.0002,0.0044,0.43,0.18,0.61
+high,1,Lux,No rhizobia,mix,16,0,1,0,0,0,0.48,0.1,0.58
+high,1,Original,No rhizobia,mix,54,0,1,0,0,0,0.58,0.13,0.71
+high,1,Marshall,No rhizobia,mix,1,0,1,0,0,0,0.47,0.17,0.64
+high,2,Marshall,No rhizobia,mix,58,0,1,0,0,0,0.43,0.1,0.53
+high,2,Lux,No rhizobia,mix,65,0,1,0,0,0,0.44,0.13,0.57
+high,2,Original,No rhizobia,mix,69,0,1,0,0,0,0.71,0.28,0.99
+high,3,Lux,No rhizobia,mix,52,0,1,0,0,0,0.3,0.04,0.34
+high,3,Marshall,No rhizobia,mix,55,0,1,0,0,0,0.14,0.04,0.18
+high,3,Original,No rhizobia,mix,75,0,1,0,0,0,0.22,0.08,0.3
+high,4,Original,No rhizobia,mix,56,0,1,0,0,0,0.44,0.13,0.57
+high,4,Lux,No rhizobia,mix,17,0,1,0,0,0,0.36,0.12,0.48
+high,4,Marshall,No rhizobia,mix,54,,0,,,,,,0
+high,5,Marshall,No rhizobia,mix,28,0,1,0,0,0,0.19,0.03,0.22
+high,5,Lux,No rhizobia,mix,72,0,1,0,0,0,0.63,0.14,0.77
+high,5,Original,No rhizobia,mix,27,0,1,0,0,0,0.56,0.46,1.02
+high,6,Marshall,No rhizobia,mix,13,0,1,0,0,0,0.45,0.12,0.57
+high,6,Lux,No rhizobia,mix,61,0,1,0,0,0,0.63,0.32,0.95
+high,6,Original,No rhizobia,mix,21,,0,,,,,,0
+high,7,Original,No rhizobia,mix,58,0,1,0,0,0,0.31,0.06,0.37
+high,7,Marshall,No rhizobia,mix,26,0,1,0,0,0,0.2,0.04,0.24
+high,7,Lux,No rhizobia,mix,20,0,1,0,0,0,0.44,0.13,0.57
+high,8,Marshall,No rhizobia,mix,21,0,1,0,0,0,0.36,0.12,0.48
+high,8,Lux,No rhizobia,mix,19,0,1,0,0,0,0.82,0.28,1.1
+high,8,Original,No rhizobia,mix,57,0,1,0,0,0,0.63,0.28,0.91
+high,9,Original,No rhizobia,mix,70,0,1,0,0,0,0.51,0.13,0.64
+high,9,Marshall,No rhizobia,mix,31,0,1,0,0,0,0.43,0.12,0.55
+high,9,Lux,No rhizobia,mix,21,0,1,0,0,0,0.64,0.27,0.91
+high,10,Original,No rhizobia,mix,28,0,1,0,0,0,0.6,0.17,0.77
+high,10,Lux,No rhizobia,mix,55,0,1,0,0,0,0.65,0.21,0.86
+high,10,Marshall,No rhizobia,mix,,,0,,,,,,0
+high,11,Marshall,No rhizobia,mix,62,0,1,0,0,0,0.57,0.12,0.69
+high,11,Original,No rhizobia,mix,23,0,1,0,0,0,0.53,0.16,0.69
+high,11,Lux,No rhizobia,mix,54,0,1,0,0,0,0.45,0.19,0.64
+high,12,Lux,No rhizobia,mix,66,0,1,0,0,0,0.75,0.33,1.08
+high,12,Marshall,No rhizobia,mix,29,0,1,0,0,0,0.73,0.34,1.07
+high,12,Original,No rhizobia,mix,26,,0,,,,,,0
+high,13,Original,No rhizobia,mix,35,0,1,0,0,0,0.3,0.07,0.37
+high,13,Marshall,No rhizobia,mix,35,0,1,0,0,0,0.37,0.11,0.48
+high,13,Lux,No rhizobia,mix,33,0,1,0,0,0,0.53,0.16,0.69
+high,14,Lux,No rhizobia,mix,3,0,1,0,0,0,0.19,0.04,0.23
+high,14,Original,No rhizobia,mix,29,0,1,0,0,0,0.29,0.08,0.37
+high,14,Marshall,No rhizobia,mix,3,0,1,0,0,0,0.27,0.14,0.41
+high,15,Original,No rhizobia,mix,68,0,1,0,0,0,0.54,0.23,0.77
+high,15,Marshall,No rhizobia,mix,33,0,1,0,0,0,0.54,0.26,0.8
+high,15,Lux,No rhizobia,mix,37,0,1,0,0,0,0.6,0.35,0.95
+high,16,Original,No rhizobia,mix,62,0,1,0,0,0,0.63,0.15,0.78
+high,16,Lux,No rhizobia,mix,39,0,1,0,0,0,0.46,0.13,0.59
+high,16,Marshall,No rhizobia,mix,32,0,1,0,0,0,0.73,0.27,1
+high,17,Marshall,No rhizobia,mix,45,0,1,0,0,0,0.19,0.04,0.23
+high,17,Lux,No rhizobia,mix,36,0,1,0,0,0,0.58,0.21,0.79
+high,17,Original,No rhizobia,mix,44,0,1,0,0,0,0.46,0.18,0.64
+high,18,Lux,No rhizobia,mix,38,0,1,0,0,0,0.51,0.13,0.64
+high,18,Marshall,No rhizobia,mix,40,0,1,0,0,0,0.19,0.05,0.24
+high,18,Original,No rhizobia,mix,41,0,1,0,0,0,0.51,0.28,0.79
+high,19,Original,No rhizobia,mix,36,0,1,0,0,0,0.3,0.06,0.36
+high,19,Marshall,No rhizobia,mix,43,0,1,0,0,0,0.5,0.14,0.64
+high,19,Lux,No rhizobia,mix,40,0,1,0,0,0,0.53,0.23,0.76
+high,20,Original,No rhizobia,mix,37,0,1,0,0,0,0.17,0.03,0.2
+high,20,Lux,No rhizobia,mix,2,0,1,0,0,0,0.29,0.1,0.39
+high,20,Marshall,No rhizobia,mix,,,0,,,,,,0
+high,21,Lux,No rhizobia,mix,87,0,1,0,0,0,0.47,0.08,0.55
+high,21,Original,No rhizobia,mix,9,0,1,0,0,0,0.3,0.09,0.39
+high,21,Marshall,No rhizobia,mix,59,0,1,0,0,0,0.75,0.3,1.05
+high,22,Lux,No rhizobia,mix,81,0,1,0,0,0,0.49,0.08,0.57
+high,22,Marshall,No rhizobia,mix,15,0,1,0,0,0,0.55,0.16,0.71
+high,22,Original,No rhizobia,mix,50,0,1,0,0,0,0.55,0.22,0.77
+high,23,Original,No rhizobia,mix,51,0,1,0,0,0,0.16,0.03,0.19
+high,23,Lux,No rhizobia,mix,79,0,1,0,0,0,0.62,0.14,0.76
+high,23,Marshall,No rhizobia,mix,8,0,1,0,0,0,0.16,0.05,0.21
+high,24,Lux,No rhizobia,mix,88,0,1,0,0,0,0.42,0.09,0.51
+high,24,Original,No rhizobia,mix,10,0,1,0,0,0,0.12,0.03,0.15
+high,24,Marshall,No rhizobia,mix,,,0,,,0,,,0
+high,25,Lux,No rhizobia,mix,78,0,1,0,0,0,0.31,0.05,0.36
+high,25,Marshall,No rhizobia,mix,74,0,1,0,0,0,0.58,0.13,0.71
+high,25,Original,No rhizobia,mix,15,0,1,0,0,0,0.31,0.14,0.45
+high,26,Lux,No rhizobia,mix,82,0,1,0,0,0,0.67,0.21,0.88
+high,26,Original,No rhizobia,mix,7,0,1,0,0,0,0.31,0.11,0.42
+high,26,Marshall,No rhizobia,mix,65,0,1,0,0,0,0.51,0.23,0.74
+high,27,Lux,No rhizobia,mix,80,0,1,0,0,0,0.57,0.18,0.75
+high,27,Marshall,No rhizobia,mix,10,0,1,0,0,0,0.39,0.18,0.57
+high,27,Original,No rhizobia,mix,8,,0,,,,,,0
+high,28,Original,No rhizobia,mix,90,0,1,0,0,0,0.65,0.12,0.77
+high,28,Lux,No rhizobia,mix,85,0,1,0,0,0,0.63,0.22,0.85
+high,28,Marshall,No rhizobia,mix,50,,0,,,,,,0
+high,29,Marshall,No rhizobia,mix,72,0,1,0,0,0,0.33,0.06,0.39
+high,29,Original,No rhizobia,mix,72,0,1,0,0,0,0.56,0.14,0.7
+high,29,Lux,No rhizobia,mix,63,0,1,0,0,0,0.42,0.19,0.61
+high,30,Lux,No rhizobia,mix,6,0,1,0,0,0,0.43,0.09,0.52
+high,30,Original,No rhizobia,mix,52,0,1,0,0,0,0.4,0.12,0.52
+high,30,Marshall,No rhizobia,mix,19,0,1,0,0,0,0.47,0.22,0.69
+low,31,Lux,No rhizobia,mix,48,0,1,0,0,0,0.39,0.15,0.54
+low,31,Marshall,No rhizobia,mix,18,0,1,0,0,0,0.46,0.21,0.67
+low,31,Original,No rhizobia,mix,65,0,1,0,0,0,0.37,0.23,0.6
+low,32,Marshall,No rhizobia,mix,16,0,1,0,0,0,0.31,0.1,0.41
+low,32,Original,No rhizobia,mix,16,0,1,0,0,0,0.53,0.32,0.85
+low,33,Lux,No rhizobia,mix,10,0,1,0,0,0,0.13,0.03,0.16
+low,33,Marshall,No rhizobia,mix,69,0,1,0,0,0,0.71,0.33,1.04
+low,33,Original,No rhizobia,mix,59,0,1,0,0,0,0.78,0.43,1.21
+low,34,Lux,No rhizobia,mix,22,0,1,0,0,0,0.47,0.1,0.57
+low,34,Marshall,No rhizobia,mix,56,0,1,0,0,0,0.37,0.11,0.48
+low,34,Original,No rhizobia,mix,61,0,1,0,0,0,0.96,0.31,1.27
+low,35,Lux,No rhizobia,mix,25,0,1,0,0,0,0.51,0.12,0.63
+low,35,Marshall,No rhizobia,mix,71,0,1,0,0,0,0.43,0.23,0.66
+low,35,Original,No rhizobia,mix,17,0,1,0,0,0,0.46,0.46,0.92
+low,36,Marshall,No rhizobia,mix,61,0,1,0,0,0,0.19,0.02,0.21
+low,36,Lux,No rhizobia,mix,11,0,1,0,0,0,0.27,0.13,0.4
+low,36,Original,No rhizobia,mix,19,0,1,0,0,0,0.47,0.23,0.7
+low,37,Marshall,No rhizobia,mix,42,0,1,0,0,0,0.56,0.16,0.72
+low,37,Lux,No rhizobia,mix,9,0,1,0,0,0,0.38,0.15,0.53
+low,37,Original,No rhizobia,mix,42,0,1,0,0,0,0.67,0.31,0.98
+low,38,Lux,No rhizobia,mix,51,0,1,0,0,0,0.52,0.13,0.65
+low,38,Original,No rhizobia,mix,40,0,1,0,0,0,0.24,0.08,0.32
+low,38,Marshall,No rhizobia,mix,38,0,1,0,0,0,0.37,0.15,0.52
+low,39,Lux,No rhizobia,mix,90,0,1,0,0,0,0.49,0.13,0.62
+low,39,Original,No rhizobia,mix,32,0,1,0,0,0,0.43,0.12,0.55
+low,39,Marshall,No rhizobia,mix,36,0,1,0,0,0,0.38,0.22,0.6
+low,40,Lux,No rhizobia,mix,53,0,1,0,0,0,0.36,0.13,0.49
+low,40,Marshall,No rhizobia,mix,34,0,1,0,0,0,0.7,0.3,1
+low,40,Original,No rhizobia,mix,14,0,1,0,0,0,0.44,0.34,0.78
+low,41,Lux,No rhizobia,mix,69,0,1,0,0,0,0.25,0.1,0.35
+low,41,Marshall,No rhizobia,mix,81,0,1,0,0,0,0.25,0.1,0.35
+low,41,Original,No rhizobia,mix,82,0,1,0,0,0,0.72,0.42,1.14
+low,42,Marshall,No rhizobia,mix,84,0,1,0,0,0,0.52,0.19,0.71
+low,42,Lux,No rhizobia,mix,59,0,1,0,0,0,0.61,0.23,0.84
+low,42,Original,No rhizobia,mix,83,0,1,0,0,0,0.28,0.11,0.39
+low,43,Lux,No rhizobia,mix,75,0,1,0,0,0,0.56,0.19,0.75
+low,43,Original,No rhizobia,mix,85,0,1,0,0,0,0.55,0.25,0.8
+low,43,Marshall,No rhizobia,mix,80,0,1,0,0,0,0.49,0.24,0.73
+low,44,Lux,No rhizobia,mix,60,0,1,0,0,0,0.67,0.23,0.9
+low,44,Marshall,No rhizobia,mix,86,0,1,0,0,0,0.41,0.16,0.57
+low,44,Original,No rhizobia,mix,80,0,1,0,0,0,0.4,0.19,0.59
+low,45,Marshall,No rhizobia,mix,82,0,1,0,0,0,0.57,0.23,0.8
+low,45,Original,No rhizobia,mix,86,0,1,0,0,0,0.59,0.28,0.87
+low,45,Lux,No rhizobia,mix,49,0,1,0,0,0,0.51,0.27,0.78
+low,46,Lux,No rhizobia,mix,58,0,1,0,0,0,0.54,0.13,0.67
+low,46,Marshall,No rhizobia,mix,88,0,1,0,0,0,0.55,0.16,0.71
+low,46,Original,No rhizobia,mix,88,0,1,0,0,0,0.51,0.29,0.8
+low,47,Marshall,No rhizobia,mix,89,0,1,0,0,0,0.27,0.08,0.35
+low,47,Lux,No rhizobia,mix,1,0,1,0,0,0,0.34,0.14,0.48
+low,47,Original,No rhizobia,mix,79,0,1,0,0,0,0.61,0.45,1.06
+low,48,Marshall,No rhizobia,mix,24,0,1,0,0,0,0.19,0.04,0.23
+low,48,Original,No rhizobia,mix,46,0,1,0,0,0,0.35,0.1,0.45
+low,48,Lux,No rhizobia,mix,23,0,1,0,0,0,0.23,0.08,0.31
+low,49,Original,No rhizobia,mix,73,0,1,0,0,0,0.44,0.16,0.6
+low,49,Marshall,No rhizobia,mix,77,0,1,0,0,0,0.41,0.18,0.59
+low,49,Lux,No rhizobia,mix,62,0,1,0,0,0,0.28,0.13,0.41
+low,50,Marshall,No rhizobia,mix,4,0,1,0,0,0,0.37,0.16,0.53
+low,50,Lux,No rhizobia,mix,70,0,1,0,0,0,0.64,0.28,0.92
+low,50,Original,No rhizobia,mix,12,0,1,0,0,0,0.48,0.35,0.83
+low,51,Original,No rhizobia,mix,76,0,1,0,0,0,0.84,0.22,1.06
+low,51,Marshall,No rhizobia,mix,12,0,1,0,0,0,0.35,0.1,0.45
+low,51,Lux,No rhizobia,mix,13,0,1,0,0,0,0.34,0.2,0.54
+low,52,Original,No rhizobia,mix,77,0,1,0,0,0,0.4,0.14,0.54
+low,52,Marshall,No rhizobia,mix,48,0,1,0,0,0,0.37,0.15,0.52
+low,52,Lux,No rhizobia,mix,26,0,1,0,0,0,0.79,0.41,1.2
+low,53,Lux,No rhizobia,mix,29,0,1,0,0,0,0.36,0.12,0.48
+low,53,Marshall,No rhizobia,mix,67,0,1,0,0,0,0.5,0.18,0.68
+low,53,Original,No rhizobia,mix,11,0,1,0,0,0,0.34,0.19,0.53
+low,54,Lux,No rhizobia,mix,64,0,1,0,0,0,0.45,0.15,0.6
+low,54,Original,No rhizobia,mix,6,0,1,0,0,0,0.52,0.2,0.72
+low,54,Marshall,No rhizobia,mix,63,0,1,0,0,0,0.61,0.24,0.85
+low,55,Lux,No rhizobia,mix,47,0,1,0,0,0,0.27,0.06,0.33
+low,55,Original,No rhizobia,mix,5,0,1,0,0,0,0.34,0.24,0.58
+low,55,Marshall,No rhizobia,mix,6,0,1,0,0,0,0.58,0.43,1.01
+low,56,Lux,No rhizobia,mix,31,0,1,0,0,0,0.54,0.17,0.71
+low,56,Marshall,No rhizobia,mix,5,0,1,0,0,0,0.5,0.17,0.67
+low,56,Original,No rhizobia,mix,48,0,1,0,0,0,0.63,0.24,0.87
+low,57,Lux,No rhizobia,mix,30,0,1,0,0,0,0.52,0.2,0.72
+low,57,Marshall,No rhizobia,mix,44,0,1,0,0,0,0.51,0.2,0.71
+low,57,Original,No rhizobia,mix,45,0,1,0,0,0,0.39,0.16,0.55
+low,58,Lux,No rhizobia,mix,32,0,1,0,0,0,0.29,0.08,0.37
+low,58,Original,No rhizobia,mix,38,0,1,0,0,0,0.63,0.28,0.91
+low,58,Marshall,No rhizobia,mix,7,,0,,,,,,0
+low,59,Marshall,No rhizobia,mix,22,0,1,0,0,0,0.34,0.06,0.4
+low,59,Lux,No rhizobia,mix,42,0,1,0,0,0,0.45,0.14,0.59
+low,59,Original,No rhizobia,mix,31,1,1,,,,0.63,0.45,1.08
+low,60,Lux,No rhizobia,mix,44,0,1,0,0,0,0.26,0.08,0.34
+low,60,Original,No rhizobia,mix,22,0,1,0,0,0,0.6,0.23,0.83
+low,60,Marshall,No rhizobia,mix,25,0,1,0,0,0,0.29,0.21,0.5
